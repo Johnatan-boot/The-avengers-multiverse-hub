@@ -1,5 +1,7 @@
 # 🛡️ Avenger Multiverse Hub
 
+https://youtu.be/lVnIZk5o5Eg
+
 Plataforma web interativa inspirada na era **Avengers: Doomsday** e no **Multiverso Cinematográfico da Marvel (MCU)**. O projeto reúne carrossel de trailers com análises e spoilers, catálogo de heróis organizado por equipes, linha temporal das fases do MCU, central de podcasts e vazamentos, painel de métricas, loja temática e um assistente virtual interativo (**IronBot**).
 
 ---
