@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-doom-green: #005a2b;
+  --color-doom-dark: #06090f;
+  --color-doom-graphite: #1a1a1a;
+  --color-doom-accent: #00ff7f;
+  --color-navbar-bg: #06090f;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-doom-dark text-white font-sans;
+  }
+}
+
+.glass-morphism {
+  @apply bg-navbar-bg/95 backdrop-blur-xl border border-white/5;
+}
+
+.doom-gradient {
+  background: linear-gradient(135deg, var(--color-doom-dark) 0%, var(--color-doom-graphite) 50%, var(--color-doom-green) 100%);
+}
+
+.hero-glow {
+  box-shadow: 0 0 30px rgba(0, 255, 127, 0.2);
+}

@@ -1,0 +1,9 @@
+{
+  "name": " The Avenger Multiverse Hub",
+  "description": "A premium platform for the Avengers: Doomsday era, featuring hero profiles, business dashboards, e-commerce, and fan community hubs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
