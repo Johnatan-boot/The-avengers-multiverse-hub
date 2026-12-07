@@ -1,3 +1,20 @@
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162459" src="https://github.com/user-attachments/assets/9e69f93a-c882-4693-8a2a-7c0f321f4065" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162449" src="https://github.com/user-attachments/assets/ac5fb444-a7c3-498a-9677-8e0ad3165b24" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162442" src="https://github.com/user-attachments/assets/6ec6c48e-17dc-48b1-81a3-5d11200449f1" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162434" src="https://github.com/user-attachments/assets/35440835-7201-45fd-8cd6-30d2911eb5d5" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162427" src="https://github.com/user-attachments/assets/81c7e0b3-9c18-4eb9-ae94-661ebba0164b" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162421" src="https://github.com/user-attachments/assets/bce3dde8-db81-458e-a166-ccad5389e123" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162414" src="https://github.com/user-attachments/assets/fedd6d04-182a-4541-863d-f8b55368c67c" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162352" src="https://github.com/user-attachments/assets/7a263d38-8aa3-4763-a1df-360aa328a13e" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162345" src="https://github.com/user-attachments/assets/744304ba-697e-450a-bc38-0a0871bb146e" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162335" src="https://github.com/user-attachments/assets/c5cb16f9-0671-434d-9e2e-ec733bb8a4bb" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162324" src="https://github.com/user-attachments/assets/b9f63bc8-b7d4-429c-85e7-4bf45410c431" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162316" src="https://github.com/user-attachments/assets/77ca3ea9-05db-4db1-9826-d0480223199b" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162309" src="https://github.com/user-attachments/assets/a700035c-fc05-4660-8220-5d0278a72592" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162302" src="https://github.com/user-attachments/assets/755a30e7-7d3f-4297-8ff8-97336e2b867c" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162256" src="https://github.com/user-attachments/assets/abe6aae6-79c6-4cca-8f64-38201503f512" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162250" src="https://github.com/user-attachments/assets/666eb1ce-90c9-41fa-8432-4ddcb7a8a467" />
+<img width="1366" height="768" alt="Captura de tela 2026-12-07 162242" src="https://github.com/user-attachments/assets/b107b821-b433-4b37-8c46-b723faa268ff" />
 # 🦸 The Avengers Multiverse Hub
 
 ### Explore the Multiverse. Assemble the Heroes. Protect Every Timeline.
